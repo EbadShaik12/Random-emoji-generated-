@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spin-a-Moji</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Rye&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-effects"></div>
+    <main class="container">
+        <h1 class="title">Magic Emoji Wheel</h1>
+
+        <div class="theme-selector">
+            <button class="theme-btn active" data-theme="variety">✨ Variety</button>
+            <button class="theme-btn" data-theme="food">🍔 Food</button>
+            <button class="theme-btn" data-theme="animals">🦁 Animals</button>
+            <button class="theme-btn" data-theme="sports">⚽ Sports</button>
+            <button class="theme-btn" data-theme="faces">😎 Faces</button>
+        </div>
+
+        <div class="wheel-wrapper">
+            <div class="gold-rim" id="rim"></div>
+
+            <div class="wheel-container">
+                <div class="wheel" id="wheel"></div>
+            </div>
+
+            <div class="center-piece">
+                <div class="center-text">
+                    Magic<br>Emoji<br>Wheel
+                </div>
+            </div>
+
+            <div class="indicator">▼</div>
+        </div>
+
+        <button id="spin-btn" class="spin-btn">SPIN!</button>
+
+        <div id="result-modal" class="result-modal hidden">
+            <div class="result-content">
+                <span id="result-emoji">?</span>
+                <h2 id="result-text">Mood</h2>
+                <div class="modal-actions">
+                    <button id="copy-btn" class="action-btn copy-btn">📋 Copy</button>
+                    <button id="close-btn" class="action-btn close-btn">Again</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="rainfall-container"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
